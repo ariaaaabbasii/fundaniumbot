@@ -1378,9 +1378,25 @@
       "url": "https://www.funda.nl/detail/koop/noord-scharwoude/appartement-dorpsstraat-693/44690584/",
       "firstSeenAt": "2026-11-28T20:40:26.628Z"
     },
+    "44691373": {
+      "url": "https://www.funda.nl/detail/koop/wormerveer/appartement-westerstraat-77/44691373/",
+      "firstSeenAt": "2026-12-01T10:12:32.853Z"
+    },
     "44691431": {
       "url": "https://www.funda.nl/detail/koop/hoorn-nh/appartement-t-grachtje-over-142/44691431/",
       "firstSeenAt": "2026-11-28T20:40:26.628Z"
+    },
+    "44692316": {
+      "url": "https://www.funda.nl/detail/koop/heemskerk/appartement-ingen-houszstraat-5/44692316/",
+      "firstSeenAt": "2026-12-01T10:12:32.853Z"
+    },
+    "44692595": {
+      "url": "https://www.funda.nl/detail/koop/heemskerk/appartement-beneluxlaan-293/44692595/",
+      "firstSeenAt": "2026-12-01T10:12:32.853Z"
+    },
+    "44693589": {
+      "url": "https://www.funda.nl/detail/koop/heemskerk/appartement-ingen-houszstraat-93/44693589/",
+      "firstSeenAt": "2026-12-01T10:12:32.853Z"
     },
     "44696453": {
       "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-grutterij-11/44696453/",
@@ -1821,7 +1837,7 @@
     }
   },
   "top10Cache": null,
-  "lastCheckAt": "2026-11-29T01:40:17.245Z",
+  "lastCheckAt": "2026-12-01T10:12:32.853Z",
   "lastSearchCount": 120,
   "lastNoNewNotificationAt": null,
   "telegramUpdateOffset": 0
