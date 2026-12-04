@@ -1162,6 +1162,26 @@
       "url": "https://www.funda.nl/detail/koop/wormerveer/appartement-zwaanstraat-18/44599520/",
       "firstSeenAt": "2026-09-10T09:46:37.524Z"
     },
+    "44605039": {
+      "url": "https://www.funda.nl/detail/koop/den-helder/appartement-jan-clompstraat-71/44605039/",
+      "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
+    "44605624": {
+      "url": "https://www.funda.nl/detail/koop/amsterdam/appartement-langswater-17/44605624/",
+      "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
+    "44606853": {
+      "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-schipperstraat-22/44606853/",
+      "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
+    "44607454": {
+      "url": "https://www.funda.nl/detail/koop/zaandam/appartement-fluitekruidweg-28/44607454/",
+      "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
+    "44607596": {
+      "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-kerkstraat-66/44607596/",
+      "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
     "44654493": {
       "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-begijnenstraat-2-b/44654493/",
       "firstSeenAt": "2026-11-28T20:40:26.628Z"
@@ -1837,7 +1857,7 @@
     }
   },
   "top10Cache": null,
-  "lastCheckAt": "2026-12-01T10:12:32.853Z",
+  "lastCheckAt": "2026-12-04T07:08:18.088Z",
   "lastSearchCount": 120,
   "lastNoNewNotificationAt": null,
   "telegramUpdateOffset": 0
