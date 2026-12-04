@@ -990,6 +990,10 @@
       "url": "https://www.funda.nl/detail/koop/castricum/appartement-sans-souci-44/44562561/",
       "firstSeenAt": "2026-08-21T22:11:36.517Z"
     },
+    "44562805": {
+      "url": "https://www.funda.nl/detail/koop/zandvoort/appartement-burgemeester-van-fenemaplein-2-a0905/44562805/",
+      "firstSeenAt": "2026-12-04T23:00:03.688Z"
+    },
     "44563479": {
       "url": "https://www.funda.nl/detail/koop/amsterdam/appartement-langswater-433/44563479/",
       "firstSeenAt": "2026-08-23T10:03:52.732Z"
@@ -1174,6 +1178,10 @@
       "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-schipperstraat-22/44606853/",
       "firstSeenAt": "2026-12-04T07:08:18.088Z"
     },
+    "44607399": {
+      "url": "https://www.funda.nl/detail/koop/zaandam/appartement-fluitekruidweg-213/44607399/",
+      "firstSeenAt": "2026-12-04T23:00:03.688Z"
+    },
     "44607454": {
       "url": "https://www.funda.nl/detail/koop/zaandam/appartement-fluitekruidweg-28/44607454/",
       "firstSeenAt": "2026-12-04T07:08:18.088Z"
@@ -1181,6 +1189,10 @@
     "44607596": {
       "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-kerkstraat-66/44607596/",
       "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
+    "44609465": {
+      "url": "https://www.funda.nl/detail/koop/amsterdam/appartement-het-breed-733/44609465/",
+      "firstSeenAt": "2026-12-04T23:00:03.688Z"
     },
     "44654493": {
       "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-begijnenstraat-2-b/44654493/",
@@ -1469,6 +1481,14 @@
     "80055435": {
       "url": "https://www.funda.nl/detail/koop/zaandam/appartement-fluitekruidweg-118/80055435/",
       "firstSeenAt": "2026-11-28T20:40:26.628Z"
+    },
+    "80061095": {
+      "url": "https://www.funda.nl/detail/koop/breezand/appartement-lenteklokje-1/80061095/",
+      "firstSeenAt": "2026-12-04T23:00:03.688Z"
+    },
+    "80062439": {
+      "url": "https://www.funda.nl/detail/koop/velsen-noord/appartement-wijkeroogstraat-2/80062439/",
+      "firstSeenAt": "2026-12-04T23:00:03.688Z"
     },
     "80800030": {
       "url": "https://www.funda.nl/detail/koop/haarlem/appartement-schotlandstraat-152/80800030/",
@@ -1857,7 +1877,7 @@
     }
   },
   "top10Cache": null,
-  "lastCheckAt": "2026-12-04T07:08:18.088Z",
+  "lastCheckAt": "2026-12-04T23:00:03.687Z",
   "lastSearchCount": 120,
   "lastNoNewNotificationAt": null,
   "telegramUpdateOffset": 0
