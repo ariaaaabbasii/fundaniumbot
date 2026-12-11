@@ -710,6 +710,10 @@
       "url": "https://www.funda.nl/detail/koop/zaandam/appartement-glanerbeek-2/44498643/",
       "firstSeenAt": "2026-06-13T14:32:36.281Z"
     },
+    "44499033": {
+      "url": "https://www.funda.nl/detail/koop/purmerend/appartement-oostervenne-415/44499033/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
     "44499083": {
       "url": "https://www.funda.nl/detail/koop/haarlem/appartement-landschot-102/44499083/",
       "firstSeenAt": "2026-06-16T07:39:16.248Z"
@@ -1166,6 +1170,34 @@
       "url": "https://www.funda.nl/detail/koop/wormerveer/appartement-zwaanstraat-18/44599520/",
       "firstSeenAt": "2026-09-10T09:46:37.524Z"
     },
+    "44600183": {
+      "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-cornelis-pronklaan-1/44600183/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "44600240": {
+      "url": "https://www.funda.nl/detail/koop/purmerend/appartement-oostervenne-312/44600240/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "44601200": {
+      "url": "https://www.funda.nl/detail/koop/heerhugowaard/appartement-type-n-bouwnr-502/44601200/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "44601423": {
+      "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-judith-leysterstraat-37/44601423/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "44601804": {
+      "url": "https://www.funda.nl/detail/koop/heemskerk/appartement-bachstraat-58/44601804/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "44603043": {
+      "url": "https://www.funda.nl/detail/koop/heerhugowaard/appartement-bergmolen-36/44603043/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "44603631": {
+      "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-winkelwaard-69/44603631/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
     "44605039": {
       "url": "https://www.funda.nl/detail/koop/den-helder/appartement-jan-clompstraat-71/44605039/",
       "firstSeenAt": "2026-12-04T07:08:18.088Z"
@@ -1189,6 +1221,10 @@
     "44607596": {
       "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-kerkstraat-66/44607596/",
       "firstSeenAt": "2026-12-04T07:08:18.088Z"
+    },
+    "44609161": {
+      "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-passage-8/44609161/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
     },
     "44609465": {
       "url": "https://www.funda.nl/detail/koop/amsterdam/appartement-het-breed-733/44609465/",
@@ -1489,6 +1525,10 @@
     "80062439": {
       "url": "https://www.funda.nl/detail/koop/velsen-noord/appartement-wijkeroogstraat-2/80062439/",
       "firstSeenAt": "2026-12-04T23:00:03.688Z"
+    },
+    "80065120": {
+      "url": "https://www.funda.nl/detail/koop/julianadorp/appartement-landbouwstraat-320/80065120/",
+      "firstSeenAt": "2026-12-11T01:25:28.318Z"
     },
     "80800030": {
       "url": "https://www.funda.nl/detail/koop/haarlem/appartement-schotlandstraat-152/80800030/",
@@ -1877,7 +1917,7 @@
     }
   },
   "top10Cache": null,
-  "lastCheckAt": "2026-12-04T23:00:03.687Z",
+  "lastCheckAt": "2026-12-11T01:25:28.317Z",
   "lastSearchCount": 120,
   "lastNoNewNotificationAt": null,
   "telegramUpdateOffset": 0
