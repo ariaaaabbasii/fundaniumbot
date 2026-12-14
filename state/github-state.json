@@ -1230,6 +1230,14 @@
       "url": "https://www.funda.nl/detail/koop/amsterdam/appartement-het-breed-733/44609465/",
       "firstSeenAt": "2026-12-04T23:00:03.688Z"
     },
+    "44615767": {
+      "url": "https://www.funda.nl/detail/koop/heemstede/appartement-scholtenlaan-206/44615767/",
+      "firstSeenAt": "2026-12-14T21:40:59.032Z"
+    },
+    "44616592": {
+      "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-aert-de-gelderlaan-234/44616592/",
+      "firstSeenAt": "2026-12-14T21:40:59.032Z"
+    },
     "44654493": {
       "url": "https://www.funda.nl/detail/koop/beverwijk/appartement-begijnenstraat-2-b/44654493/",
       "firstSeenAt": "2026-11-28T20:40:26.628Z"
@@ -1529,6 +1537,18 @@
     "80065120": {
       "url": "https://www.funda.nl/detail/koop/julianadorp/appartement-landbouwstraat-320/80065120/",
       "firstSeenAt": "2026-12-11T01:25:28.318Z"
+    },
+    "80070370": {
+      "url": "https://www.funda.nl/detail/koop/alkmaar/appartement-van-ostadelaan-334/80070370/",
+      "firstSeenAt": "2026-12-14T21:40:59.032Z"
+    },
+    "80070809": {
+      "url": "https://www.funda.nl/detail/koop/amsterdam/appartement-langswater-809/80070809/",
+      "firstSeenAt": "2026-12-14T21:40:59.032Z"
+    },
+    "80079055": {
+      "url": "https://www.funda.nl/detail/koop/ijmuiden/appartement-fidelishof-59/80079055/",
+      "firstSeenAt": "2026-12-14T21:40:59.032Z"
     },
     "80800030": {
       "url": "https://www.funda.nl/detail/koop/haarlem/appartement-schotlandstraat-152/80800030/",
@@ -1917,7 +1937,7 @@
     }
   },
   "top10Cache": null,
-  "lastCheckAt": "2026-12-11T01:25:28.317Z",
+  "lastCheckAt": "2026-12-14T21:40:59.031Z",
   "lastSearchCount": 120,
   "lastNoNewNotificationAt": null,
   "telegramUpdateOffset": 0
